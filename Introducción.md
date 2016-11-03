@@ -1,1 +1,4 @@
-¿Cómo Compilar en Go?
+Compilar en Go
+Tipos de Datos
+Entrada y Salida en Go
+Operaciones
