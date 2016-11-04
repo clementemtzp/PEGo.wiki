@@ -20,4 +20,5 @@ Este ejecuta una acción (o grupo de acciones) si la expresión es cierta y otra
 Evalúa una expresión que pueda tomar n valores (enteros, caracteres y lógicos pero nunca reales) y ejecuta una acción o grupo de acciones diferente en función del valor tomado por la expresión selectora.
 
 Las expresiones switch-case se utilizan normalmente para sustituir una gran cantidad de expresiones if-else, los valores que pueden usarse son enteros o caracteres, nunca valores en punto flotante.
-ver ejemplo
+
+[Ver Ejemplo](https://github.com/clementemtzp/PEGo/blob/master/econtrol/switch.go)
