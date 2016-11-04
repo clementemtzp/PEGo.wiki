@@ -19,8 +19,7 @@ Ingrese un número: 5
 * **P03**
 Calcular X^n usando multiplicaciones. Suponga n entera.
 ```
-8
-3
+8 3
 8 ^ 3 = 512
 ```
 * **P04**
