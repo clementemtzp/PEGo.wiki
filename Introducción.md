@@ -64,4 +64,14 @@ fmt.Println("5%2 =",5%2)
 }
 ```
 ## Variables
+Para declarar variables en Go es de la siguiente manera.
+Cadena:
+`var c string ="Hola mundo"`
+Enteros:
+`var num int =45`
+Flotante
+`var flotante float64 =45.78`
+
+En Go tambien se pueden declarar variables constantes
+`const constante string= "Variable Constante"`
 
