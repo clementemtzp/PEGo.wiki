@@ -1,6 +1,7 @@
 ## Ciclo For
-Este ciclo es uno de los mas usados para repetir una secuencia de instrucciones, sobre todo cuando se conoce la cantidad exacta de veces que se quiere que se ejecute una instrucción simple o compuesta.
-Su forma general es la siguiente:
+Go tiene sólo un operando para definir los bucles, los bucles for.
+
+El bucle for básico es muy parecido al que se utiliza en C o Java, salvo que los ( ) desaparecen (ni siquiera son opcionales) y las llaves { } son obligatorias.
 
 `for inicialización; condición; incremento`
 `{ `
@@ -9,7 +10,9 @@ Su forma general es la siguiente:
 `}`
 
 ## If - else
-Este ejecuta una acción (o grupo de acciones) si la expresión es cierta y otra acción (o grupo) si es falsa
+La instrucción if es similar a la sentencia en C o Java, salvo que los paréntesis ( ) desaparecen (ni siquiera son opcionales) y las llaves { } son obligatorias.
+
+Las variables declaradas dentro de la instrucción de inicialización de un if son también visibles dentro de los bloques else.
 `if condición {`
    `// Ejecutar estas instrucciones si la condición genera verdadero`
  `}`
