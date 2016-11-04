@@ -36,3 +36,32 @@ fmt.Println("1.2 + 1.2 =", 1.2 + 1.2)
 Salida `1.2+1.2=2.4`
 ### Cadenas
 ejemplo 
+```go
+package main
+import "fmt"
+func main() {
+fmt.Println(len("Hola Mundo"))//longitud de cadena
+fmt.Println("Hola " + "Mundo")//concatenar cadenas
+}
+```
+
+## Operadores Aritmeticos
+* + =>Suma
+* - =>Resta
+* * =>Producto
+* / =>División
+* % =>Modulo
+Ejemplo:
+```go
+package main
+import "fmt"
+func main() {
+fmt.Println("2+5 =",2+5)
+fmt.Println("5-2 =",5-2)
+fmt.Println("5*2 =",5*2)
+fmt.Println("5/2 =",5/2)
+fmt.Println("5%2 =",5%2)
+}
+```
+## Variables
+
