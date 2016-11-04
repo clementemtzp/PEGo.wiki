@@ -121,7 +121,7 @@ Mayo
 Escribe los primeros N dígitos de la sucesión de Fibonacci.
 
 ```
-25
+8
 0
 1
 1
@@ -131,4 +131,5 @@ Escribe los primeros N dígitos de la sucesión de Fibonacci.
 8
 13
 21
+34
 ```
