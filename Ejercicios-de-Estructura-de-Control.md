@@ -133,3 +133,4 @@ Dame un numero: 8
 21
 34
 ```
+## [Soluciones de los ejercicios](https://github.com/clementemtzp/PEGo/tree/master/econtrol/ejercicios)
